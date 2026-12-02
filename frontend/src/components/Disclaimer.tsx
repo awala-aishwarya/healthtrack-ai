@@ -22,12 +22,12 @@ export default function Disclaimer({
 
           <p className="mt-2 text-sm leading-relaxed text-[#526c60]">
             {message ||
-              'This educational prototype uses a machine learning model trained on synthetic data. Confidence scores are not clinically validated probabilities. It does not provide medical diagnoses.'}
+              'This educational prototype uses a machine learning model trained on synthetic data. Confidence scores are not clinically validated probabilities. It does not provide medical diagnoses. Consult a qualified healthcare professional for medical advice.'}
           </p>
 
           <p className="mt-3 text-xs leading-relaxed text-[#526c60]">
-            Consult a qualified healthcare professional for medical advice.
-            For severe or emergency symptoms, seek immediate medical care.
+            For severe or emergency symptoms, seek immediate
+            medical care.
           </p>
         </div>
       </div>
