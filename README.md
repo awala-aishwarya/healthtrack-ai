@@ -630,58 +630,21 @@ The Joblib artifact should only be loaded from a trusted source. The recommended
 | Could | Setup and training instructions | Included |
 | Could | Example inputs and outputs | Included |
 
+
 ## 16. AI Usage Disclosure
 
-ChatGPT by OpenAI was used as an AI-assisted development tool throughout this project.
+ChatGPT was used as a development assistant to support technical planning, implementation guidance, code suggestions, debugging, and documentation.
 
-### Areas of AI assistance
+AI assistance was particularly useful in refining the machine learning pipeline, structuring API integration, improving frontend components, and identifying testing scenarios.
 
-- Project planning and architecture.
-- Synthetic dataset generation logic.
-- Machine learning training and evaluation code.
-- FastAPI endpoint implementation.
-- React and TypeScript component development.
-- Responsive UI design.
-- Browser-local storage implementation.
-- Automated test development.
-- Debugging and lint error resolution.
-- Documentation preparation.
+The implementation was integrated, tested, and refined in the local development environment. Model performance, API responses, input validation, error handling, and application functionality were verified through actual execution.
 
-### Verification and developer involvement
+All reported evaluation metrics and test results are based on actual experiments and testing.
 
-AI-generated suggestions and code were integrated into the local project and verified through actual execution.
+The application operates independently of generative AI tools and uses a locally trained Random Forest model for predictions.
 
-The development process included:
 
-- Running dataset generation and inspecting dataset statistics.
-- Executing model training and checking actual evaluation metrics.
-- Verifying feature-group separation.
-- Testing API responses and input validation.
-- Running all 21 automated backend tests.
-- Correcting frontend error handling to satisfy ESLint.
-- Running TypeScript compilation and production builds.
-- Manually testing multiple symptom combinations.
-- Verifying saved assessment functionality.
-- Simulating model failure and confirming successful recovery.
-- Checking responsive layouts using browser mobile emulation.
-- Refining the medical disclaimer.
-- Maintaining incremental Git commits.
-
-The reported metrics, test results, and prediction examples are based on observed local execution rather than fabricated or estimated results.
-
-ChatGPT was used during development only. The application's runtime prediction system uses the locally trained Random Forest model and does not require an LLM API.
-
-## 17. Limitations
-
-- The dataset is synthetic and does not represent real clinical populations.
-- Only 30 predefined symptoms and 10 condition classes are supported.
-- The model does not consider age, medical history, symptom duration, or severity.
-- Model confidence scores are not clinically calibrated probabilities.
-- Unrepresented conditions cannot be predicted reliably.
-- Saved assessments are limited to the current browser.
-- The application is not intended for clinical or production healthcare use.
-
-## 18. Author
+## 17. Author
 
 **Awala Aishwarya**
 
