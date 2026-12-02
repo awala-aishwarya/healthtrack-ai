@@ -7,6 +7,8 @@ import {
 
 import Layout from './components/Layout'
 import SymptomChecker from './pages/SymptomChecker'
+import Results from './pages/Results'
+import SavedResults from './pages/SavedResults'
 
 export default function App() {
   return (
@@ -17,20 +19,12 @@ export default function App() {
 
           <Route
             path="results"
-            element={
-              <h1 className="text-2xl font-semibold">
-                Prediction results
-              </h1>
-            }
+            element={<Results />}
           />
 
           <Route
             path="saved"
-            element={
-              <h1 className="text-2xl font-semibold">
-                Saved results
-              </h1>
-            }
+            element={<SavedResults />}
           />
 
           <Route
